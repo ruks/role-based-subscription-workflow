@@ -18,7 +18,7 @@
         <dependency>
             <groupId>org.wso2.carbon.apimgt</groupId>
             <artifactId>org.wso2.carbon.apimgt.impl</artifactId>
-            <version>6.5.349</version>
+            <version>9.32.167</version>
         </dependency>
     </dependencies>
     <repositories>
